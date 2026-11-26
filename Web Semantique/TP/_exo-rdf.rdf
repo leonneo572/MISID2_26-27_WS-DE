@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:local="http://www.exemple.tn/Vocabulary#">
+
+  <!-- ===== Exercice 10 (questions 22 à 24) : description de Sonia Ben Salah ===== -->
+  <!-- Une seule description pour le même sujet : 5 triplets -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Profs#SoniaBenSalah">
+    <rdf:type rdf:resource="http://www.exemple.tn/Vocabulary#Enseignant"/>
+    <local:email>sonia.bensalah@exemple.tn</local:email>
+    <local:adresse>5 avenue Habib Bourguiba, Ariana</local:adresse>
+    <local:createur rdf:resource="http://www.sonia.exemple.tn"/>
+    <local:responsable rdf:resource="http://www.exemple.tn/Profs#info"/>
+  </rdf:Description>
+
+  <!-- ===== Exercice 11 (question 26) : nœud vide imbriqué ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Profs#info">
+    <local:responsable>
+      <rdf:Description>
+        <local:nom>Trabelsi</local:nom>
+        <local:prenom>Sami</local:prenom>
+        <local:email>sami.trabelsi@exemple.tn</local:email>
+      </rdf:Description>
+    </local:responsable>
+  </rdf:Description>
+
+  <!-- ===== Exercice 11 (question 27) : même information avec rdf:nodeID ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Profs#info">
+    <local:responsable rdf:nodeID="r1"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:nodeID="r1">
+    <local:nom>Trabelsi</local:nom>
+    <local:prenom>Sami</local:prenom>
+    <local:email>sami.trabelsi@exemple.tn</local:email>
+  </rdf:Description>
+
+  <!-- Second bloc pour le même nœud : nouveau triplet -->
+  <rdf:Description rdf:nodeID="r1">
+    <local:travailleA rdf:resource="http://www.exemple.tn/Profs#info"/>
+  </rdf:Description>
+
+  <!-- ===== Exercice 12 (question 30) : conteneur Seq ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Cursus#Master">
+    <local:modules>
+      <rdf:Seq>
+        <rdf:li rdf:resource="http://www.exemple.tn/Cursus#WebSemantique"/>
+        <rdf:li rdf:resource="http://www.exemple.tn/Cursus#BaseDeDonnees"/>
+        <rdf:li rdf:resource="http://www.exemple.tn/Cursus#ERP"/>
+      </rdf:Seq>
+    </local:modules>
+  </rdf:Description>
+
+  <!-- ===== Exercice 12 (question 31) : conteneur Alt avec rdf:_1, rdf:_2, rdf:_3 ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Cursus#WebSemantique">
+    <local:plateformes>
+      <rdf:Alt>
+        <rdf:_1 rdf:resource="http://www.exemple.tn/Plateformes#Moodle"/>
+        <rdf:_2 rdf:resource="http://www.exemple.tn/Plateformes#Teams"/>
+        <rdf:_3 rdf:resource="http://www.exemple.tn/Plateformes#Zoom"/>
+      </rdf:Alt>
+    </local:plateformes>
+  </rdf:Description>
+
+  <!-- ===== Exercice 12 (question 32) : conteneur Bag de littéraux ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Cursus#GroupeA">
+    <local:prenoms>
+      <rdf:Bag>
+        <rdf:li>Amine</rdf:li>
+        <rdf:li>Salma</rdf:li>
+        <rdf:li>Yassine</rdf:li>
+      </rdf:Bag>
+    </local:prenoms>
+  </rdf:Description>
+
+  <!-- ===== Exercice 13 (question 34) : classes et sous-classes ===== -->
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Vehicule"/>
+
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Voiture">
+    <rdfs:subClassOf rdf:resource="http://www.exemple.tn/Vocabulary#Vehicule"/>
+  </rdfs:Class>
+
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Citadine">
+    <rdfs:subClassOf rdf:resource="http://www.exemple.tn/Vocabulary#Voiture"/>
+  </rdfs:Class>
+
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Camion">
+    <rdfs:subClassOf rdf:resource="http://www.exemple.tn/Vocabulary#Vehicule"/>
+  </rdfs:Class>
+
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Personne"/>
+
+  <!-- Instance -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Parc#MaClio">
+    <rdf:type rdf:resource="http://www.exemple.tn/Vocabulary#Citadine"/>
+  </rdf:Description>
+
+  <!-- ===== Exercice 14 (question 36) : propriétés ===== -->
+  <rdf:Property rdf:about="http://www.exemple.tn/Vocabulary#utilisePar">
+    <rdfs:comment>personne qui utilise le véhicule</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.exemple.tn/Vocabulary#Vehicule"/>
+    <rdfs:range rdf:resource="http://www.exemple.tn/Vocabulary#Personne"/>
+  </rdf:Property>
+
+  <rdf:Property rdf:about="http://www.exemple.tn/Vocabulary#louePar">
+    <rdfs:subPropertyOf rdf:resource="http://www.exemple.tn/Vocabulary#utilisePar"/>
+  </rdf:Property>
+
+  <rdf:Property rdf:about="http://www.exemple.tn/Vocabulary#immatriculation">
+    <rdfs:domain rdf:resource="http://www.exemple.tn/Vocabulary#Vehicule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+  </rdf:Property>
+
+  <!-- ===== Exercice 14 (question 37) : MaClio est louée par Nour (aucun type donné) ===== -->
+  <rdf:Description rdf:about="http://www.exemple.tn/Parc#MaClio">
+    <local:louePar rdf:resource="http://www.exemple.tn/Parc#Nour"/>
+  </rdf:Description>
+
+  <!-- ===== Exercice 15 (question 40) : schéma Animal / Chat / Personne ===== -->
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Animal"/>
+
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Chat">
+    <rdfs:subClassOf rdf:resource="http://www.exemple.tn/Vocabulary#Animal"/>
+  </rdfs:Class>
+
+  <rdf:Property rdf:about="http://www.exemple.tn/Vocabulary#possede">
+    <rdfs:domain rdf:resource="http://www.exemple.tn/Vocabulary#Personne"/>
+    <rdfs:range rdf:resource="http://www.exemple.tn/Vocabulary#Animal"/>
+  </rdf:Property>
+
+  <rdf:Description rdf:about="http://www.exemple.tn/Parc#Tarek">
+    <rdf:type rdf:resource="http://www.exemple.tn/Vocabulary#Personne"/>
+    <local:possede rdf:resource="http://www.exemple.tn/Parc#Mimi"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.exemple.tn/Parc#Mimi">
+    <rdf:type rdf:resource="http://www.exemple.tn/Vocabulary#Chat"/>
+  </rdf:Description>
+
+  <!-- ===== Exercice 16 (question 42) : bloc corrigé ===== -->
+  <rdfs:Class rdf:about="http://www.exemple.tn/Vocabulary#Cours">
+    <rdfs:subClassOf rdf:resource="http://www.exemple.tn/Vocabulary#Document"/>
+  </rdfs:Class>
+
+  <rdf:Property rdf:about="http://www.exemple.tn/Vocabulary#auteur">
+    <rdfs:comment>auteur du cours</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.exemple.tn/Vocabulary#Cours"/>
+    <rdfs:range rdf:resource="http://www.exemple.tn/Vocabulary#Personne"/>
+  </rdf:Property>
+
+</rdf:RDF>

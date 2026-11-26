@@ -11,8 +11,8 @@
   DTS:LocaleID="1036"
   DTS:ObjectName="Package_Final"
   DTS:PackageType="5"
-  DTS:VersionBuild="32"
-  DTS:VersionGUID="{4C308371-2C7D-4E10-A9EF-5AA34E6535E8}">
+  DTS:VersionBuild="33"
+  DTS:VersionGUID="{441B8C0B-B44E-4C99-B268-382A410C52A8}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -6864,177 +6864,73 @@ where [refTable].[CodePostal] = ?</property>
       <GraphLayout
         Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="160,41.6"
-          Id="Package\Flux Faits\ADO NET Source"
-          TopLeft="117.999997131527,65.5" />
-        <NodeLayout
-          Size="179.2,41.6"
-          Id="Package\Flux Faits\ADO NET Destination"
-          TopLeft="560.499974593521,36.5666670764817" />
-        <NodeLayout
-          Size="156,41.6"
-          Id="Package\Flux Faits\Recherche client"
-          TopLeft="179.666663707131,223.433332652317" />
-        <NodeLayout
           Size="188,41.6"
           Id="Package\Flux Faits\Conversion de données"
           TopLeft="31.3333401175006,150.30000003616" />
-        <EdgeLayout
-          Id="Package\Flux Faits.Paths[ADO NET Source Output]"
-          TopLeft="197.999997131527,107.1">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-72.6666570140261,43.2000000361602"
-              Start="0,0"
-              End="-72.6666570140261,35.7000000361602">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,17.6000000180801" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,17.6000000180801"
-                    Point2="0,21.6000000180801"
-                    Point3="-4,21.6000000180801" />
-                  <mssgle:LineSegment
-                    End="-68.6666570140261,21.6000000180801" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-68.6666570140261,21.6000000180801"
-                    Point2="-72.6666570140261,21.6000000180801"
-                    Point3="-72.6666570140261,25.6000000180801" />
-                  <mssgle:LineSegment
-                    End="-72.6666570140261,35.7000000361602" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Flux Faits.Paths[Sortie de conversion de données]"
-          TopLeft="125.333340117501,191.90000003616">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="132.33332358963,31.533332616157"
-              Start="0,0"
-              End="132.33332358963,24.033332616157">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,11.7666663080785" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,11.7666663080785"
-                    Point2="0,15.7666663080785"
-                    Point3="4,15.7666663080785" />
-                  <mssgle:LineSegment
-                    End="128.33332358963,15.7666663080785" />
-                  <mssgle:CubicBezierSegment
-                    Point1="128.33332358963,15.7666663080785"
-                    Point2="132.33332358963,15.7666663080785"
-                    Point3="132.33332358963,19.7666663080785" />
-                  <mssgle:LineSegment
-                    End="132.33332358963,24.033332616157" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="163.2,41.6"
-          Id="Package\Flux Faits\Recherche produit"
-          TopLeft="334.66665851656,301.633332525757" />
-        <EdgeLayout
-          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance]"
-          TopLeft="257.666663707131,265.033332652317">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="158.599994809429,36.5999998734394"
-              Start="0,0"
-              End="158.599994809429,29.0999998734394">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,14.2999999367197" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.2999999367197"
-                    Point2="0,18.2999999367197"
-                    Point3="4,18.2999999367197" />
-                  <mssgle:LineSegment
-                    End="154.599994809429,18.2999999367197" />
-                  <mssgle:CubicBezierSegment
-                    Point1="154.599994809429,18.2999999367197"
-                    Point2="158.599994809429,18.2999999367197"
-                    Point3="158.599994809429,22.2999999367197" />
-                  <mssgle:LineSegment
-                    End="158.599994809429,29.0999998734394" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-12.3770143140355,23.2999999367197,183.3540234375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="148,41.6"
-          Id="Package\Flux Faits\Recherche site"
-          TopLeft="545.499970495702,231.699998499354" />
-        <EdgeLayout
-          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance1]"
-          TopLeft="442.133325183226,301.633332525757">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="177.366645312476,-28.3333340264028"
-              Start="0,0"
-              End="177.366645312476,-20.8333340264028">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-7.49838215828776" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,-7.49838215828776"
-                    Point2="0,-11.4983821582878"
-                    Point3="4,-11.4983821582878" />
-                  <mssgle:LineSegment
-                    End="173.366645312476,-11.4983821582878" />
-                  <mssgle:CubicBezierSegment
-                    Point1="173.366645312476,-11.4983821582878"
-                    Point2="177.366645312476,-11.4983821582878"
-                    Point3="177.366645312476,-15.4983821582878" />
-                  <mssgle:LineSegment
-                    End="177.366645312476,-20.8333340264028" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-2.99368906251202,-6.49838215828776,183.3540234375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
         <NodeLayout
           Size="153.6,41.6"
           Id="Package\Flux Faits\Recherche Date"
           TopLeft="566.33330432988,157.699999222557" />
         <NodeLayout
+          Size="148,41.6"
+          Id="Package\Flux Faits\Recherche site"
+          TopLeft="545.499970495702,231.699998499354" />
+        <NodeLayout
           Size="154.4,41.6"
           Id="Package\Flux Faits\Colonne dérivée"
           TopLeft="399.666648408606,155.566666913761" />
+        <NodeLayout
+          Size="163.2,41.6"
+          Id="Package\Flux Faits\Recherche produit"
+          TopLeft="334.66665851656,301.633332525757" />
+        <NodeLayout
+          Size="160,41.6"
+          Id="Package\Flux Faits\ADO NET Source"
+          TopLeft="117.999997131527,65.5" />
+        <NodeLayout
+          Size="156,41.6"
+          Id="Package\Flux Faits\Recherche client"
+          TopLeft="179.666663707131,223.433332652317" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\Flux Faits\ADO NET Destination"
+          TopLeft="560.499974593521,36.5666670764817" />
+        <EdgeLayout
+          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance3]"
+          TopLeft="667.399970996547,157.699999222557">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-17.2999964030255,-79.5333321460751"
+              Start="0,0"
+              End="-17.2999964030255,-72.0333321460751">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-28.3052916139727" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-28.3052916139727"
+                    Point2="0,-32.3052916139727"
+                    Point3="-4,-32.3052916139727" />
+                  <mssgle:LineSegment
+                    End="-13.2999964030255,-32.3052916139727" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-13.2999964030255,-32.3052916139727"
+                    Point2="-17.2999964030255,-32.3052916139727"
+                    Point3="-17.2999964030255,-36.3052916139727" />
+                  <mssgle:LineSegment
+                    End="-17.2999964030255,-72.0333321460751" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-100.327009920263,-27.3052916139727,183.3540234375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance2]"
           TopLeft="619.499970495702,231.699998499354">
@@ -7072,6 +6968,112 @@ where [refTable].[CodePostal] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
+          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance1]"
+          TopLeft="442.133325183226,301.633332525757">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="177.366645312476,-28.3333340264028"
+              Start="0,0"
+              End="177.366645312476,-20.8333340264028">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-7.49838215828776" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-7.49838215828776"
+                    Point2="0,-11.4983821582878"
+                    Point3="4,-11.4983821582878" />
+                  <mssgle:LineSegment
+                    End="173.366645312476,-11.4983821582878" />
+                  <mssgle:CubicBezierSegment
+                    Point1="173.366645312476,-11.4983821582878"
+                    Point2="177.366645312476,-11.4983821582878"
+                    Point3="177.366645312476,-15.4983821582878" />
+                  <mssgle:LineSegment
+                    End="177.366645312476,-20.8333340264028" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-2.99368906251202,-6.49838215828776,183.3540234375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance]"
+          TopLeft="257.666663707131,265.033332652317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="158.599994809429,36.5999998734394"
+              Start="0,0"
+              End="158.599994809429,29.0999998734394">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.2999999367197" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.2999999367197"
+                    Point2="0,18.2999999367197"
+                    Point3="4,18.2999999367197" />
+                  <mssgle:LineSegment
+                    End="154.599994809429,18.2999999367197" />
+                  <mssgle:CubicBezierSegment
+                    Point1="154.599994809429,18.2999999367197"
+                    Point2="158.599994809429,18.2999999367197"
+                    Point3="158.599994809429,22.2999999367197" />
+                  <mssgle:LineSegment
+                    End="158.599994809429,29.0999998734394" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-12.3770143140355,23.2999999367197,183.3540234375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Flux Faits.Paths[Sortie de conversion de données]"
+          TopLeft="125.333340117501,191.90000003616">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="132.33332358963,31.533332616157"
+              Start="0,0"
+              End="132.33332358963,24.033332616157">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,11.7666663080785" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,11.7666663080785"
+                    Point2="0,15.7666663080785"
+                    Point3="4,15.7666663080785" />
+                  <mssgle:LineSegment
+                    End="128.33332358963,15.7666663080785" />
+                  <mssgle:CubicBezierSegment
+                    Point1="128.33332358963,15.7666663080785"
+                    Point2="132.33332358963,15.7666663080785"
+                    Point3="132.33332358963,19.7666663080785" />
+                  <mssgle:LineSegment
+                    End="132.33332358963,24.033332616157" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
           Id="Package\Flux Faits.Paths[Sortie de colonne dérivée]"
           TopLeft="476.866648408606,155.566666913761">
           <EdgeLayout.Curve>
@@ -7106,44 +7108,150 @@ where [refTable].[CodePostal] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Flux Faits.Paths[Sortie de recherche avec correspondance3]"
-          TopLeft="667.399970996547,157.699999222557">
+          Id="Package\Flux Faits.Paths[ADO NET Source Output]"
+          TopLeft="197.999997131527,107.1">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-17.2999964030255,-79.5333321460751"
+              EndConnector="-72.6666570140261,43.2000000361602"
               Start="0,0"
-              End="-17.2999964030255,-72.0333321460751">
+              End="-72.6666570140261,35.7000000361602">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,-28.3052916139727" />
+                    End="0,17.6000000180801" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,-28.3052916139727"
-                    Point2="0,-32.3052916139727"
-                    Point3="-4,-32.3052916139727" />
+                    Point1="0,17.6000000180801"
+                    Point2="0,21.6000000180801"
+                    Point3="-4,21.6000000180801" />
                   <mssgle:LineSegment
-                    End="-13.2999964030255,-32.3052916139727" />
+                    End="-68.6666570140261,21.6000000180801" />
                   <mssgle:CubicBezierSegment
-                    Point1="-13.2999964030255,-32.3052916139727"
-                    Point2="-17.2999964030255,-32.3052916139727"
-                    Point3="-17.2999964030255,-36.3052916139727" />
+                    Point1="-68.6666570140261,21.6000000180801"
+                    Point2="-72.6666570140261,21.6000000180801"
+                    Point3="-72.6666570140261,25.6000000180801" />
                   <mssgle:LineSegment
-                    End="-17.2999964030255,-72.0333321460751" />
+                    End="-72.6666570140261,35.7000000361602" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-100.327009920263,-27.3052916139727,183.3540234375,11.609375"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\Recherche Date">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DimDates]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\Recherche site">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DimSite]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\Recherche produit">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DimProduit]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\Recherche client">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DimClient]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Flux Faits\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
   <TaskHost
     design-time-name="Package\Tâche Clients">
     <LayoutInfo>
@@ -8103,114 +8211,6 @@ where [refTable].[CodePostal] = ?</property>
   <PipelineComponentMetadata
     design-time-name="Package\Tâche Sites\ADO NET Destination">
     <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\ADO NET Source">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\ADO NET Destination">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\Recherche client">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string">[dbo].[DimClient]</Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\Recherche produit">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string">[dbo].[DimProduit]</Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\Recherche site">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string">[dbo].[DimSite]</Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Flux Faits\Recherche Date">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string">[dbo].[DimDates]</Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
       <Property>
         <Name>DataSourceViewID</Name>
       </Property>

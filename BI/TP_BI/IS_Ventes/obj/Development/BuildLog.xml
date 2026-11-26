@@ -2,7 +2,7 @@
 <BuildLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ProjectInfo>
     <Name>IS_Ventes</Name>
-    <LastWriteTime>2026-11-13T09:13:23.4539229Z</LastWriteTime>
+    <LastWriteTime>2026-11-21T17:44:23.3178255Z</LastWriteTime>
     <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
   </ProjectInfo>
   <LastBuildInfos>
@@ -18,7 +18,17 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>Package_Final.dtsx</Name>
-      <LastWriteTime>2026-11-13T19:07:12.0299834Z</LastWriteTime>
+      <LastWriteTime>2026-11-20T08:37:02.538038Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>Package_Charge_DW-Plein.dtsx</Name>
+      <LastWriteTime>2026-11-20T08:41:53.7209555Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>Package_Charge_DW-Plein_Increment.dtsx</Name>
+      <LastWriteTime>2026-11-21T18:39:45.1216024Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
   </LastBuildInfos>
