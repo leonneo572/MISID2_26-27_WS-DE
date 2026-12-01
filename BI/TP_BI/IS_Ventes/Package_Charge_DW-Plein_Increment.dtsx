@@ -11,8 +11,8 @@
   DTS:LocaleID="1036"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="14"
-  DTS:VersionGUID="{89669F20-EE4B-4B65-B69A-14636313F2E6}">
+  DTS:VersionBuild="16"
+  DTS:VersionGUID="{7E5BDA68-1AEE-48B8-B4E6-B0ACD0195C95}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -2915,29 +2915,9 @@ where [refTable].[CodePostal] = ?</property>
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="141.6,41.6"
-          Id="Package\Flux sites\Sites from SA"
-          TopLeft="53.8333306925166,34.0999998011192" />
-        <NodeLayout
-          Size="145.6,41.6"
-          Id="Package\Flux sites\Sites from DW"
-          TopLeft="318.833317852683,28.5666667148802" />
-        <NodeLayout
-          Size="179.2,41.6"
-          Id="Package\Flux sites\ADO NET Destination"
-          TopLeft="597.166637617682,45.5666668052806" />
-        <NodeLayout
           Size="114.4,41.6"
           Id="Package\Flux sites\Sort SA"
           TopLeft="84.6666672585739,111.96666655216" />
-        <NodeLayout
-          Size="117.6,41.6"
-          Id="Package\Flux sites\Sort DW"
-          TopLeft="340.499988252918,102.966666823361" />
-        <NodeLayout
-          Size="160,41.6"
-          Id="Package\Flux sites\Jointure de fusion"
-          TopLeft="172.16666575604,233.499999457598" />
         <NodeLayout
           Size="208.8,41.6"
           Id="Package\Flux sites\Fractionnement conditionnel"
@@ -2947,9 +2927,109 @@ where [refTable].[CodePostal] = ?</property>
           Id="Package\Flux sites\Recherche Geo"
           TopLeft="580.49998005728,218.09999998192" />
         <NodeLayout
+          Size="117.6,41.6"
+          Id="Package\Flux sites\Sort DW"
+          TopLeft="340.499988252918,102.966666823361" />
+        <NodeLayout
+          Size="141.6,41.6"
+          Id="Package\Flux sites\Sites from SA"
+          TopLeft="53.8333306925166,34.0999998011192" />
+        <NodeLayout
+          Size="160,41.6"
+          Id="Package\Flux sites\Jointure de fusion"
+          TopLeft="172.16666575604,233.499999457598" />
+        <NodeLayout
+          Size="145.6,41.6"
+          Id="Package\Flux sites\Sites from DW"
+          TopLeft="318.833317852683,28.5666667148802" />
+        <NodeLayout
           Size="188,41.6"
           Id="Package\Flux sites\Conversion de données"
           TopLeft="451.333322087096,355.566665901277" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\Flux sites\ADO NET Destination"
+          TopLeft="597.166637617682,45.5666668052806" />
+        <EdgeLayout
+          Id="Package\Flux sites.Paths[Sortie de conversion de données]"
+          TopLeft="545.333322087096,355.566665901277">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="110.766657970184,-95.8666659193569"
+              Start="0,0"
+              End="110.766657970184,-88.3666659193569">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-43.9333329596784" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-43.9333329596784"
+                    Point2="0,-47.9333329596784"
+                    Point3="4,-47.9333329596784" />
+                  <mssgle:LineSegment
+                    End="106.766657970184,-47.9333329596784" />
+                  <mssgle:CubicBezierSegment
+                    Point1="106.766657970184,-47.9333329596784"
+                    Point2="110.766657970184,-47.9333329596784"
+                    Point3="110.766657970184,-51.9333329596784" />
+                  <mssgle:LineSegment
+                    End="110.766657970184,-88.3666659193569" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Flux sites.Paths[Case insertion]"
+          TopLeft="345.133336019681,372.799999050796">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="106.199986067415,0"
+              Start="0,0"
+              End="98.699986067415,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="98.699986067415,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="17.8555399087075,5,62.98890625,9.5537109375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Flux sites.Paths[ADO NET Source Output1]"
+          TopLeft="395.466653052801,70.1666667148802">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,32.8000001084804"
+              Start="0,0"
+              End="0,25.3000001084804">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.3000001084804" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Flux sites.Paths[ADO NET Source Output]"
           TopLeft="124.633330692517,75.6999998011192">
@@ -2985,19 +3065,31 @@ where [refTable].[CodePostal] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Flux sites.Paths[ADO NET Source Output1]"
-          TopLeft="395.466653052801,70.1666667148802">
+          Id="Package\Flux sites.Paths[Sortie de tri1]"
+          TopLeft="399.299988252918,144.566666823361">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,32.8000001084804"
+              EndConnector="-121.799989163545,88.933332634237"
               Start="0,0"
-              End="0,25.3000001084804">
+              End="-121.799989163545,81.433332634237">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,25.3000001084804" />
+                    End="0,48.8316827530121" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,48.8316827530121"
+                    Point2="0,52.8316827530121"
+                    Point3="-4,52.8316827530121" />
+                  <mssgle:LineSegment
+                    End="-117.799989163545,52.8316827530121" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-117.799989163545,52.8316827530121"
+                    Point2="-121.799989163545,52.8316827530121"
+                    Point3="-121.799989163545,56.8316827530121" />
+                  <mssgle:LineSegment
+                    End="-121.799989163545,81.433332634237" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3012,152 +3104,26 @@ where [refTable].[CodePostal] = ?</property>
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="110.299998497466,79.9333329054382"
+              EndConnector="84.9666651641328,79.933332905438"
               Start="0,0"
-              End="110.299998497466,72.4333329054382">
+              End="84.9666651641328,72.433332905438">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,35.9666664527191" />
+                    End="0,43.4851482606562" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,35.9666664527191"
-                    Point2="0,39.9666664527191"
-                    Point3="4,39.9666664527191" />
+                    Point1="0,43.4851482606562"
+                    Point2="0,47.4851482606562"
+                    Point3="4,47.4851482606562" />
                   <mssgle:LineSegment
-                    End="106.299998497466,39.9666664527191" />
+                    End="80.9666651641328,47.4851482606562" />
                   <mssgle:CubicBezierSegment
-                    Point1="106.299998497466,39.9666664527191"
-                    Point2="110.299998497466,39.9666664527191"
-                    Point3="110.299998497466,43.9666664527191" />
+                    Point1="80.9666651641328,47.4851482606562"
+                    Point2="84.9666651641328,47.4851482606562"
+                    Point3="84.9666651641328,51.4851482606562" />
                   <mssgle:LineSegment
-                    End="110.299998497466,72.4333329054382" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Flux sites.Paths[Sortie de tri1]"
-          TopLeft="399.299988252918,144.566666823361">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-121.799989163545,88.9333326342371"
-              Start="0,0"
-              End="-121.799989163545,81.4333326342371">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,48.8316827530122" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,48.8316827530122"
-                    Point2="0,52.8316827530122"
-                    Point3="-4,52.8316827530122" />
-                  <mssgle:LineSegment
-                    End="-117.799989163545,52.8316827530122" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-117.799989163545,52.8316827530122"
-                    Point2="-121.799989163545,52.8316827530122"
-                    Point3="-121.799989163545,56.8316827530122" />
-                  <mssgle:LineSegment
-                    End="-121.799989163545,81.4333326342371" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Flux sites.Paths[Sortie de jointure de fusion]"
-          TopLeft="252.16666575604,275.099999457598">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-11.4333297363588,73.3333327427175"
-              Start="0,0"
-              End="-11.4333297363588,65.8333327427175">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,32.6666663713587" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,32.6666663713587"
-                    Point2="0,36.6666663713587"
-                    Point3="-4,36.6666663713587" />
-                  <mssgle:LineSegment
-                    End="-7.43332973635884,36.6666663713587" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-7.43332973635884,36.6666663713587"
-                    Point2="-11.4333297363588,36.6666663713587"
-                    Point3="-11.4333297363588,40.6666663713587" />
-                  <mssgle:LineSegment
-                    End="-11.4333297363588,65.8333327427175" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Flux sites.Paths[Case insertion]"
-          TopLeft="345.133336019681,372.799999050796">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="106.199986067415,0"
-              Start="0,0"
-              End="98.699986067415,0">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="98.699986067415,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="17.8555399087075,5,62.98890625,9.5537109375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Flux sites.Paths[Sortie de conversion de données]"
-          TopLeft="545.333322087096,355.566665901277">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="110.766657970184,-95.8666659193569"
-              Start="0,0"
-              End="110.766657970184,-88.3666659193569">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-43.9333329596784" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,-43.9333329596784"
-                    Point2="0,-47.9333329596784"
-                    Point3="4,-47.9333329596784" />
-                  <mssgle:LineSegment
-                    End="106.766657970184,-47.9333329596784" />
-                  <mssgle:CubicBezierSegment
-                    Point1="106.766657970184,-47.9333329596784"
-                    Point2="110.766657970184,-47.9333329596784"
-                    Point3="110.766657970184,-51.9333329596784" />
-                  <mssgle:LineSegment
-                    End="110.766657970184,-88.3666659193569" />
+                    End="84.9666651641328,72.433332905438" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3202,205 +3168,45 @@ where [refTable].[CodePostal] = ?</property>
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-      </GraphLayout>
-    </LayoutInfo>
-  </TaskHost>
-  <TaskHost
-    design-time-name="Package\Tâche Clients 1">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
-        <NodeLayout
-          Size="188,41.6"
-          Id="Package\Tâche Clients 1\Conversion de données"
-          TopLeft="145.500000116725,206.99999691546" />
-        <NodeLayout
-          Size="208,41.6"
-          Id="Package\Tâche Clients 1\Recherche client existe deja"
-          TopLeft="366.33331361827,176.233332146075" />
-        <NodeLayout
-          Size="100,41.6"
-          Id="Package\Tâche Clients 1\Trier"
-          TopLeft="591.333332269555,235.299998392065" />
-        <NodeLayout
-          Size="160,41.6"
-          Id="Package\Tâche Clients 1\ADO NET Source"
-          TopLeft="167.499997586012,88.4999987632036" />
-        <NodeLayout
-          Size="179.2,41.6"
-          Id="Package\Tâche Clients 1\ADO NET Destination"
-          TopLeft="528.499992653728,79.4999993443489" />
-        <NodeLayout
-          Size="151.2,41.6"
-          Id="Package\Tâche Clients 1\Recherche Geo"
-          TopLeft="373.499999384085,363.233329943683" />
         <EdgeLayout
-          Id="Package\Tâche Clients 1.Paths[Sortie de tri]"
-          TopLeft="591.333332269555,256.099998392065">
+          Id="Package\Flux sites.Paths[Sortie de jointure de fusion]"
+          TopLeft="252.16666575604,275.099999457598">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-121.000018651285,-38.2666662459902"
+              EndConnector="-11.433329736359,73.333332742717"
               Start="0,0"
-              End="-121.000018651285,-30.7666662459902">
+              End="-11.433329736359,65.833332742717">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="-117.000018651285,0" />
+                    End="0,32.6666663713585" />
                   <mssgle:CubicBezierSegment
-                    Point1="-117.000018651285,0"
-                    Point2="-121.000018651285,0"
-                    Point3="-121.000018651285,-4" />
+                    Point1="0,32.6666663713585"
+                    Point2="0,36.6666663713585"
+                    Point3="-4,36.6666663713585" />
                   <mssgle:LineSegment
-                    End="-121.000018651285,-30.7666662459902" />
+                    End="-7.43332973635898,36.6666663713585" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-7.43332973635898,36.6666663713585"
+                    Point2="-11.433329736359,36.6666663713585"
+                    Point3="-11.433329736359,40.6666663713585" />
+                  <mssgle:LineSegment
+                    End="-11.433329736359,65.833332742717" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tâche Clients 1.Paths[Sortie de recherche sans correspondance]"
-          TopLeft="470.33331361827,176.233332146075">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="147.766679035458,-55.1333328017262"
-              Start="0,0"
-              End="147.766679035458,-47.6333328017262">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-23.5666664008631" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,-23.5666664008631"
-                    Point2="0,-27.5666664008631"
-                    Point3="4,-27.5666664008631" />
-                  <mssgle:LineSegment
-                    End="143.766679035458,-27.5666664008631" />
-                  <mssgle:CubicBezierSegment
-                    Point1="143.766679035458,-27.5666664008631"
-                    Point2="147.766679035458,-27.5666664008631"
-                    Point3="147.766679035458,-31.5666664008631" />
-                  <mssgle:LineSegment
-                    End="147.766679035458,-47.6333328017262" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-17.618672201021,-22.5666664008631,183.0040234375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tâche Clients 1.Paths[Sortie de recherche avec correspondance]"
-          TopLeft="472.966666050752,363.233329943683">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="168.366666218803,-86.3333315516181"
-              Start="0,0"
-              End="168.366666218803,-78.8333315516181">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-31.0757409864166" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,-31.0757409864166"
-                    Point2="0,-35.0757409864166"
-                    Point3="4,-35.0757409864166" />
-                  <mssgle:LineSegment
-                    End="164.366666218803,-35.0757409864166" />
-                  <mssgle:CubicBezierSegment
-                    Point1="164.366666218803,-35.0757409864166"
-                    Point2="168.366666218803,-35.0757409864166"
-                    Point3="168.366666218803,-39.0757409864166" />
-                  <mssgle:LineSegment
-                    End="168.366666218803,-78.8333315516181" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-7.49367860934835,-30.0757409864166,183.3540234375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tâche Clients 1.Paths[Sortie de conversion de données]"
-          TopLeft="239.500000116725,248.59999691546">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="185.733332600693,114.633333028223"
-              Start="0,0"
-              End="185.733332600693,107.133333028223">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,64.0597903947672" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,64.0597903947672"
-                    Point2="0,68.0597903947672"
-                    Point3="4,68.0597903947672" />
-                  <mssgle:LineSegment
-                    End="181.733332600693,68.0597903947672" />
-                  <mssgle:CubicBezierSegment
-                    Point1="181.733332600693,68.0597903947672"
-                    Point2="185.733332600693,68.0597903947672"
-                    Point3="185.733332600693,72.0597903947672" />
-                  <mssgle:LineSegment
-                    End="185.733332600693,107.133333028223" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tâche Clients 1.Paths[ADO NET Source Output]"
-          TopLeft="243.499998851369,130.099998763204">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,76.8999981522564"
-              Start="0,0"
-              End="0,69.3999981522564">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,69.3999981522564" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Tâche Clients 1\Recherche client existe deja">
+    design-time-name="Package\Flux sites\Recherche Geo">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
@@ -3410,7 +3216,7 @@ where [refTable].[CodePostal] = ?</property>
       <Property>
         <Name>UsedTableName</Name>
         <Value
-          type="q3:string">[dbo].[DimClient]</Value>
+          type="q3:string">[dbo].[DimGeographie]</Value>
       </Property>
       <Property>
         <Name>TableInfoObjectType</Name>
@@ -3419,16 +3225,6 @@ where [refTable].[CodePostal] = ?</property>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Tâche Clients 1\Recherche Geo">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:string">false</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
@@ -3456,8 +3252,202 @@ where [refTable].[CodePostal] = ?</property>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Tâche Clients 1">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="188,41.6"
+          Id="Package\Tâche Clients 1\Conversion de données"
+          TopLeft="145.500000116725,171.466663829221" />
+        <NodeLayout
+          Size="208,41.6"
+          Id="Package\Tâche Clients 1\Recherche client existe deja"
+          TopLeft="434.666643218035,167.566665539675" />
+        <NodeLayout
+          Size="100,41.6"
+          Id="Package\Tâche Clients 1\Trier"
+          TopLeft="639.666662962071,243.099998337825" />
+        <NodeLayout
+          Size="160,41.6"
+          Id="Package\Tâche Clients 1\ADO NET Source"
+          TopLeft="161.666664571398,46.8999990524848" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\Tâche Clients 1\ADO NET Destination"
+          TopLeft="593.499989102285,30.0999996878703" />
+        <NodeLayout
+          Size="151.2,41.6"
+          Id="Package\Tâche Clients 1\Recherche Geo"
+          TopLeft="351.000000613431,398.766663029922" />
+        <EdgeLayout
+          Id="Package\Tâche Clients 1.Paths[Sortie de tri]"
+          TopLeft="689.666662962071,243.099998337825">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-151.000019744037,-33.9333327981495"
+              Start="0,0"
+              End="-151.000019744037,-26.4333327981495">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-12.9666663990748" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-12.9666663990748"
+                    Point2="0,-16.9666663990748"
+                    Point3="-4,-16.9666663990748" />
+                  <mssgle:LineSegment
+                    End="-147.000019744037,-16.9666663990748" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-147.000019744037,-16.9666663990748"
+                    Point2="-151.000019744037,-16.9666663990748"
+                    Point3="-151.000019744037,-20.9666663990748" />
+                  <mssgle:LineSegment
+                    End="-151.000019744037,-26.4333327981495" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tâche Clients 1.Paths[Sortie de recherche sans correspondance]"
+          TopLeft="538.666643218035,167.566665539675">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="144.43334588425,-95.8666658518049"
+              Start="0,0"
+              End="144.43334588425,-88.3666658518049">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-43.9333329259024" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-43.9333329259024"
+                    Point2="0,-47.9333329259024"
+                    Point3="4,-47.9333329259024" />
+                  <mssgle:LineSegment
+                    End="140.43334588425,-47.9333329259024" />
+                  <mssgle:CubicBezierSegment
+                    Point1="140.43334588425,-47.9333329259024"
+                    Point2="144.43334588425,-47.9333329259024"
+                    Point3="144.43334588425,-51.9333329259024" />
+                  <mssgle:LineSegment
+                    End="144.43334588425,-88.3666658518049" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-19.2853387766249,-42.9333329259024,183.0040234375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tâche Clients 1.Paths[Sortie de recherche avec correspondance]"
+          TopLeft="450.466667280097,398.766663029922">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="239.199995681974,-114.066664692097"
+              Start="0,0"
+              End="239.199995681974,-106.566664692097">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-42.3433150790929" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-42.3433150790929"
+                    Point2="0,-46.3433150790929"
+                    Point3="4,-46.3433150790929" />
+                  <mssgle:LineSegment
+                    End="235.199995681974,-46.3433150790929" />
+                  <mssgle:CubicBezierSegment
+                    Point1="235.199995681974,-46.3433150790929"
+                    Point2="239.199995681974,-46.3433150790929"
+                    Point3="239.199995681974,-50.3433150790929" />
+                  <mssgle:LineSegment
+                    End="239.199995681974,-106.566664692097" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="27.922986122237,-41.3433150790929,183.3540234375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tâche Clients 1.Paths[Sortie de conversion de données]"
+          TopLeft="239.500000116725,213.066663829221">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="163.233333830039,185.699999200701"
+              Start="0,0"
+              End="163.233333830039,178.199999200701">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,106.253297954762" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,106.253297954762"
+                    Point2="0,110.253297954762"
+                    Point3="4,110.253297954762" />
+                  <mssgle:LineSegment
+                    End="159.233333830039,110.253297954762" />
+                  <mssgle:CubicBezierSegment
+                    Point1="159.233333830039,110.253297954762"
+                    Point2="163.233333830039,110.253297954762"
+                    Point3="163.233333830039,114.253297954762" />
+                  <mssgle:LineSegment
+                    End="163.233333830039,178.199999200701" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tâche Clients 1.Paths[ADO NET Source Output]"
+          TopLeft="240.583332344061,88.4999990524848">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,82.9666647767363"
+              Start="0,0"
+              End="0,75.4666647767363">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,75.4666647767363" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Flux sites\Recherche Geo">
+    design-time-name="Package\Tâche Clients 1\Recherche client existe deja">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
@@ -3467,7 +3457,7 @@ where [refTable].[CodePostal] = ?</property>
       <Property>
         <Name>UsedTableName</Name>
         <Value
-          type="q3:string">[dbo].[DimGeographie]</Value>
+          type="q3:string">[dbo].[DimClient]</Value>
       </Property>
       <Property>
         <Name>TableInfoObjectType</Name>
@@ -3476,6 +3466,16 @@ where [refTable].[CodePostal] = ?</property>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Tâche Clients 1\Recherche Geo">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>

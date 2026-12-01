@@ -11,8 +11,8 @@
   DTS:LocaleID="1036"
   DTS:ObjectName="Package_Staging"
   DTS:PackageType="5"
-  DTS:VersionBuild="41"
-  DTS:VersionGUID="{3938B773-6CCE-46F7-AF87-9C890D30804A}">
+  DTS:VersionBuild="43"
+  DTS:VersionGUID="{1C55933E-7BB3-4CBE-A1E0-FBD26F725B99}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -3476,8 +3476,7 @@
                       name="ClientCode" />
                     <externalMetadataColumn
                       refId="Package\Tâche facture\Source Excel 4.Outputs[Sortie de source Excel].ExternalColumns[Date]"
-                      dataType="wstr"
-                      length="255"
+                      dataType="date"
                       name="Date" />
                   </externalMetadataColumns>
                 </output>
@@ -3546,8 +3545,7 @@
                       name="ClientCode" />
                     <outputColumn
                       refId="Package\Tâche facture\Source Excel 4.Outputs[Sortie d'erreur de source Excel].Columns[Date]"
-                      dataType="wstr"
-                      length="255"
+                      dataType="date"
                       lineageId="Package\Tâche facture\Source Excel 4.Outputs[Sortie d'erreur de source Excel].Columns[Date]"
                       name="Date" />
                     <outputColumn
@@ -6216,7 +6214,7 @@
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="204.8,105.6"
+          PanelSize="244.8,105.6"
           Size="244.8,148.8"
           Id="Package\Conteneur de boucles Foreach"
           TopLeft="596.666634066238,195.39999998192" />
